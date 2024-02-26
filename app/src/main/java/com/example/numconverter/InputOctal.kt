@@ -9,6 +9,7 @@ import android.util.Log
 import android.widget.Button
 import android.widget.EditText
 import android.widget.TextView
+import android.widget.Toast
 import androidx.core.content.ContextCompat
 import com.blogspot.atifsoftwares.animatoolib.Animatoo
 import com.google.android.material.snackbar.Snackbar
@@ -84,42 +85,47 @@ class InputOctal : AppCompatActivity() {
             tvHexDecimalOutput.text = ""
             return
         }
-        //Storing input in a variable
-        val octal= (LEADING_ZERO+etInputOctal.text.toString())
-        // 1 -> if statements  //Handles Float input
-        // 2 -> else statements //Handles Integer input
+        try {
+            //Storing input in a variable
+            val octal= (LEADING_ZERO+etInputOctal.text.toString())
+            // 1 -> if statements  //Handles Float input
+            // 2 -> else statements //Handles Integer input
 
-        // converting octal to decimal
-        if(octal.contains(".")){
-            val decimal = calculateDecimal(octal)
-            tvDecimalOutput.text = decimal
-        }
-        else{
-            val decimal = convertOctalToDecimal(octal.toLong())
-            tvDecimalOutput.text = decimal.toString()
+            // converting octal to decimal
+            if(octal.contains(".")){
+                val decimal = calculateDecimal(octal)
+                tvDecimalOutput.text = decimal
+            }
+            else{
+                val decimal = convertOctalToDecimal(octal.toLong())
+                tvDecimalOutput.text = decimal.toString()
 
-        }
+            }
 
-        // converting octal to binary
-        if(octal.contains(".")){
-            val decimal = calculateDecimal(octal)
-            val binary = convertDecimalToBinary(decimal.toDouble())
-            tvBinaryOutput.text= binary
-        }else{
-            val decimal = convertOctalToDecimal(octal.toLong())
-            val binary = decimal.toString(2)
-            tvBinaryOutput.text= binary
-        }
+            // converting octal to binary
+            if(octal.contains(".")){
+                val decimal = calculateDecimal(octal)
+                val binary = convertDecimalToBinary(decimal.toDouble())
+                tvBinaryOutput.text= binary
+            }else{
+                val decimal = convertOctalToDecimal(octal.toLong())
+                val binary = decimal.toString(2)
+                tvBinaryOutput.text= binary
+            }
 
-        // converting decimal to hexadecimal
-        if (octal.contains(".")){
-            val decimal = calculateDecimal(octal)
-            val hex = convertDecimalToHex(decimal.toDouble())
-            tvHexDecimalOutput.text= hex
-        }else{
-            val decimal = convertOctalToDecimal(octal.toLong())
-            val hex = decimal.toString(16)
-            tvHexDecimalOutput.text = hex
+            // converting decimal to hexadecimal
+            if (octal.contains(".")){
+                val decimal = calculateDecimal(octal)
+                val hex = convertDecimalToHex(decimal.toDouble())
+                tvHexDecimalOutput.text= hex
+            }else{
+                val decimal = convertOctalToDecimal(octal.toLong())
+                val hex = decimal.toString(16)
+                tvHexDecimalOutput.text = hex
+            }
+        }catch (e: Exception){
+            Toast.makeText(this, MESSAGE, Toast.LENGTH_SHORT).show()
+            etInputOctal.setText("")
         }
 
     }

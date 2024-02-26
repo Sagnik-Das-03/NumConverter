@@ -9,11 +9,12 @@ import android.util.Log
 import android.widget.Button
 import android.widget.EditText
 import android.widget.TextView
+import android.widget.Toast
 import androidx.core.content.ContextCompat
 import com.blogspot.atifsoftwares.animatoolib.Animatoo
 import com.google.android.material.snackbar.Snackbar
 import kotlin.math.pow
-
+const val MESSAGE = "Number is way too big to Compute"
 const val LEADING_ZERO = "0"
 private const val TAG = "MainActivity"
 
@@ -100,40 +101,52 @@ class MainActivity : AppCompatActivity() {
             return
         }
 
-        val decimal = LEADING_ZERO+etInputDecimal.text.toString()
-        // converting decimal to binary
-        if(decimal.contains(".")){
-            val binary = convertDecimalToBinary(decimal.toDouble())
-            tvBinaryOutput.text = binary
-        }else{
-            val binary = decimal.toLong().toString(2)
-            tvBinaryOutput.text = binary
-        }
+        try {
+            val decimal = LEADING_ZERO+etInputDecimal.text.toString()
+            println("convert num method $decimal")
+            // converting decimal to binary
+            if(decimal.contains(".")){
+                val binary = convertDecimalToBinary(decimal.toDouble())
+                tvBinaryOutput.text = binary
+            }else{
+                val binary = decimal.toLong().toString(2)
+                tvBinaryOutput.text = binary
+            }
 
-        // converting decimal to octal
-        if(decimal.contains(".")){
-            val octal = convertDecimalToOctal(decimal.toDouble())
-            tvOctalOutput.text = octal
-        }else{
-            val octal = decimal.toLong().toString(8)
-            tvOctalOutput.text = octal
-        }
+            // converting decimal to octal
+            if(decimal.contains(".")){
+                val octal = convertDecimalToOctal(decimal.toDouble())
+                tvOctalOutput.text = octal
+            }else{
+                val octal = decimal.toLong().toString(8)
+                tvOctalOutput.text = octal
+            }
 
-        // converting decimal to hexadecimal
-        if (decimal.contains(".")){
-            val hex = convertDecimalToHex(decimal.toDouble())
-            tvHexDecimalOutput.text = hex
-        }else{
-            val hex = decimal.toLong().toString(16)
-            tvHexDecimalOutput.text = hex
+            // converting decimal to hexadecimal
+            if (decimal.contains(".")){
+                val hex = convertDecimalToHex(decimal.toDouble())
+                tvHexDecimalOutput.text = hex
+            }else{
+                val hex = decimal.toLong().toString(16)
+                tvHexDecimalOutput.text = hex
+            }
+        }catch (e: Exception){
+            Toast.makeText(this, MESSAGE, Toast.LENGTH_SHORT).show()
+            etInputDecimal.setText("")
         }
-
     }
 
     private fun convertDecimalToBinary(decimal: Double): String {
+        println("decimal : $decimal")
         val lShift = (decimal * 2.0.pow(8.0)).toLong()
+        println("lshift : $lShift")
         val temp = lShift.toString(2).padStart(9,'0')
+        println("temp :$temp")
         val revBinary = temp.reversed()
+        println("revBinary: $revBinary")
+        println("return: ${(revBinary.substring(0, 8) + "." + revBinary.substring(8)).reversed()}")
+        println("return 1: ${(revBinary.substring(0, 8))}")
+        println("return 2: ${(revBinary.substring(8))}")
         return (revBinary.substring(0, 8) + "." + revBinary.substring(8)).reversed()
     }
 
