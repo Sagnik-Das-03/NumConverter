@@ -14,7 +14,7 @@ import androidx.core.content.ContextCompat
 import com.blogspot.atifsoftwares.animatoolib.Animatoo
 import com.google.android.material.snackbar.Snackbar
 import kotlin.math.pow
-const val MESSAGE = "Number is way too big to Compute"
+const val MESSAGE = "Entered Number is way too big to Compute"
 const val LEADING_ZERO = "0"
 private const val TAG = "MainActivity"
 
