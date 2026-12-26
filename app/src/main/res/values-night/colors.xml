@@ -1,16 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="textColor">#FFFFFF</color>
+    <color name="page">#10131B</color>
+    <color name="panel">#1B202C</color>
     <color name="etText">#F1F3F8</color>
-    <color name="snackBar">#2A3040</color>
     <color name="hint">#98A0B3</color>
-    <color name="neutral_soft">#222836</color>
     <color name="decimal">#B9A5FF</color>
-    <color name="binary">#7DB3FF</color>
-    <color name="octal">#4FD8C6</color>
-    <color name="hex">#FFB067</color>
     <color name="decimal_soft">#2A2547</color>
+    <color name="binary">#7DB3FF</color>
     <color name="binary_soft">#1A2C4A</color>
+    <color name="octal">#4FD8C6</color>
     <color name="octal_soft">#14353A</color>
+    <color name="hex">#FFB067</color>
     <color name="hex_soft">#40291A</color>
 </resources>
