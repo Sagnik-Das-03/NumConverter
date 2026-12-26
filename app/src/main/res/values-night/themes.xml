@@ -2,17 +2,17 @@
     <!-- Base application theme. -->
     <style name="Theme.NumConverter" parent="Theme.MaterialComponents.DayNight.NoActionBar">
         <!-- Primary brand color. -->
-        <item name="colorPrimary">#FFEB3B</item>
-        <item name="colorPrimaryVariant">@color/black</item>
-        <item name="colorOnPrimary">#9C27B0</item>
+        <item name="colorPrimary">@color/decimal</item>
+        <item name="colorPrimaryVariant">#10131B</item>
+        <item name="colorOnPrimary">#10131B</item>
         <!-- Secondary brand color. -->
         <item name="colorSecondary">@color/teal_200</item>
         <item name="colorSecondaryVariant">@color/teal_200</item>
         <item name="colorOnSecondary">@color/black</item>
         <!-- Status bar color. -->
-        <item name="android:statusBarColor" tools:targetApi="l">@color/black</item>
+        <item name="android:statusBarColor" tools:targetApi="l">#10131B</item>
         <!-- Customize your theme here. -->
-        <item name="android:colorBackground">#D90D0235</item>
+        <item name="android:colorBackground">#10131B</item>
     </style>
     <style name="Theme.NumConverter.NoActionBar">
         <item name="windowActionBar">false</item>

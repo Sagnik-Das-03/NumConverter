@@ -7,7 +7,21 @@
     <color name="teal_700">#FF018786</color>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
-    <color name="textColor">#FFFFFFFF</color>
-    <color name="etText">#99000000</color>
-    <color name="snackBar">#555555</color>
+    <color name="textColor">#FFFFFF</color>
+    <color name="etText">#1F2430</color>
+    <color name="snackBar">#2A3040</color>
+    <color name="hint">#646B7A</color>
+    <color name="neutral_soft">#ECEEF4</color>
+    <color name="decimal">#5B3FC4</color>
+    <color name="binary">#1D4ED8</color>
+    <color name="octal">#0F766E</color>
+    <color name="hex">#B45309</color>
+    <color name="decimal_soft">#ECE8FB</color>
+    <color name="binary_soft">#E3ECFE</color>
+    <color name="octal_soft">#DDF3F0</color>
+    <color name="hex_soft">#FCEBD9</color>
+    <color name="decimal_button">#6D4FD8</color>
+    <color name="binary_button">#2563EB</color>
+    <color name="octal_button">#0F766E</color>
+    <color name="hex_button">#B45309</color>
 </resources>

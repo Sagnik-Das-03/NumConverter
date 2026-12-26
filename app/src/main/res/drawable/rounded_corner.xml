@@ -4,7 +4,7 @@
         android:width="2dp"
         android:color="@android:color/transparent" />
 
-    <solid android:color="#3CAEABAB" />
+    <solid android:color="#FFFFFF" />
 
     <padding
         android:left="10dp"
