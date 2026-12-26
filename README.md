@@ -1,82 +1,39 @@
-# NumConvert (Converts Number to different base)
+<img src="screenshots/icon.webp" width="96" alt="App icon" />
 
-## *Sagnik Das*
+# Num Converter
 
-**NumConvert** computes from an input and convert it to different bases. For a decimal input it converts it to binary, octal, hexa-decimal and vice versa
+An Android app that converts numbers between decimal, binary, octal and hexadecimal as you type, written in Kotlin.
 
-Time spent: **80** hours spent in total
+[Watch the demo](https://youtu.be/fpLuS9lf7gI) (recorded before the redesign)
 
-## Functionality
+## Screenshots
 
-The following **required** functionality is completed:
-
-* [x] User can enter a number in decimal or binary or octal or hexa-decimal and converts it to other three.
-* [x] Supports float input upto 8-bit floating point.
-* [x] Added support for dark mode.
-
-## Video Walkthrough
-Here's a walkthrough of implemented user stories:
-
-<p float="middle">
-    <img src='https://github.com/Sagnik-Das-03/NumConverter/blob/master/numTestMain.gif' title='Video WalkThrough' width='200' alt='Video WalkThrough' />
-    <img src='https://github.com/Sagnik-Das-03/NumConverter/blob/master/numTestMainLight.jpg' title='App Mainscreen Light' width='200' alt='App Mainscreen Light' />
-    <img src='https://github.com/Sagnik-Das-03/NumConverter/blob/master/numTestMainDark.jpg' title='App Mainscreen Dark' width='200' alt='App Mainscreen Dark' />
- </p>
-
-GIF created with [LiceCap](http://www.cockos.com/licecap/).
-
-## Instructions to Build
-
-### Method 1:
-* [x] Download Android Studio 
-
-* [x] Click the icon to download
- 
-<p align="left">
-   <a href='https://developer.android.com/studio?gclid=Cj0KCQjwqoibBhDUARIsAH2OpWi2VQ6w50tP7G8OeiMmIt9gK13cN1et0AU5tZ1O2KnjsOxrTWpP0aAr7TEALw_wcB&gclsrc=aw.ds'><img         width="150" src='https://github.com/Sagnik-Das-03/TIPPER/blob/master/studioicon.jpeg' /></a>
+<p>
+  <img src="screenshots/1.webp" width="200" alt="255 in every base" />
+  <img src="screenshots/2.webp" width="200" alt="Typing in hexadecimal" />
+  <img src="screenshots/3.webp" width="200" alt="A binary fraction" />
+  <img src="screenshots/4.webp" width="200" alt="Light mode" />
 </p>
- 
-* [x] Set up Android Studio
-
-
-* [x] Download the project zip file 
-<a href='https://github.com/Sagnik-Das-03/NumConverter/archive/refs/heads/master.zip'>Click here to Download Zip</a>
-
-* [x] Extract it and open in android studio
-
-* [x] Run the app from android studio 
-
-### Method 2:
-* [x] Download the apk(Note: Apk might not be up to date)
-<a href='https://drive.google.com/file/d/1RmxxK8SK_IAXqnmkKe_OBYzPFWV9Io_V/view?usp=share_link'>Click here to Download Apk</a>
-* [x] Install the apk on your android device
-* [x] Open the app 
-
-
-## Some TestCases with Various Inputs
-### Light Mode
-<p float="middle">
-    <img src='https://github.com/Sagnik-Das-03/NumConverter/blob/master/numTestLight%20(1).jpg' title='input 1' width='200' alt='input 1' />
-    <img src='https://github.com/Sagnik-Das-03/NumConverter/blob/master/numTestLight%20(2).jpg' title='input 2' width='200' alt='input 2' />
-    <img src='https://github.com/Sagnik-Das-03/NumConverter/blob/master/numTestLight%20(3).jpg' title='input 3' width='200' alt='input 3' />
-    <img src='https://github.com/Sagnik-Das-03/NumConverter/blob/master/numTestLight%20(4).jpg' title='input 4' width='200' alt='input 4' />
- </p>
- 
- ### Dark Mode
-<p float ="middle">
-    <img src='https://github.com/Sagnik-Das-03/NumConverter/blob/master/numTestDark%20(1).jpg' title='input 4' width='200' alt='input 4' />
-    <img src='https://github.com/Sagnik-Das-03/NumConverter/blob/master/numTestDark%20(2).jpg' title='input 4' width='200' alt='input 4' />
-    <img src='https://github.com/Sagnik-Das-03/NumConverter/blob/master/numTestDark%20(3).jpg' title='input 4' width='200' alt='input 4' />
-    <img src='https://github.com/Sagnik-Das-03/NumConverter/blob/master/numTestDark%20(4).jpg' title='input 4' width='200' alt='input 4' />
-</p>
-
 
 ## Features
 
-* Pure Kotlin
-* Calculates all the values instantly
-* Added Neuomorphism UI library
-* Added Animatoo Animation Library
+- All four bases on one screen, updated with every key
+- Tap any of them to type in that base
+- A keypad that only enables the digits the base allows
+- Whole numbers of up to 64 digits, with exact results
+- Fractions, with up to 12 digits after the point
+- Copy any result with one tap
+- Light and dark mode
+
+## Built with
+
+- Kotlin and Material Components
+- Unit tests for the conversions, in `ConverterTest.kt`
+
+## Run it
+
+1. Clone the repo and open it in Android Studio.
+2. Run it on a phone or emulator with Android 6.0 or newer.
 
 ## License
 
